@@ -18,7 +18,7 @@ The project uses Python libraries such as Pandas, NumPy and Matplotlib to analyz
 - Pandas
 - NumPy
 - Matplotlib
-
+  
 ## Dataset
 The project uses the IPL `matches.csv` dataset downloaded from Kaggle.
 
