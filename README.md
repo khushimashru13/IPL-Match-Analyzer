@@ -1,66 +1,108 @@
 # IPL Match Analyzer
 
-## Project description
-IPL Match Analyzer is a menu-driven Python application that studies historical IPL match data. It investigates whether the team winning the toss also wins the match and reports team, venue, player and season statistics.
+## Project Description
+IPL Match Analyzer is a menu-driven Python project that analyzes historical Indian Premier League (IPL) match data. It helps users understand team performance, toss results, venue statistics, player achievements and head-to-head records.
+
+The project uses Python libraries such as Pandas, NumPy and Matplotlib to analyze data and create charts.
 
 ## Objectives
-- Load, inspect and clean the IPL matches dataset.
-- Analyse data using Pandas and NumPy-compatible Python data processing.
-- Visualise findings using Matplotlib.
-- Use functions, a class and user-defined modules.
-- Save an analysis report to a text or CSV file.
+- Analyze the performance of IPL teams.
+- Check whether winning the toss helps a team win the match.
+- Compare batting-first and fielding-first results at different venues.
+- Find the top 10 Players of the Match.
+- Compare the performance of two selected teams.
+- Display results using charts.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
 
 ## Dataset
-Download `matches.csv` from the **IPL Complete Dataset** on Kaggle and place it in the same folder as `main.py`. The optional `deliveries.csv` file is not required by this version.
+The project uses the IPL `matches.csv` dataset downloaded from Kaggle.
 
-The program displays the actual column names and seasons in your downloaded file through **Dataset overview**. Record those values here after running the program. Dataset versions can cover different seasons and may use different column names.
+The dataset contains match information such as:
+- Season
+- Teams
+- Toss winner
+- Toss decision
+- Match winner
+- Venue
+- Player of the Match
 
-## Features
-1. Dataset overview: rows, columns, first five rows, data types, missing values and seasons.
-2. Team performance: matches played, matches won and win percentage.
-3. Toss analysis: how often the toss winner also won the match.
-4. Venue analysis: wins batting first versus fielding first.
-5. Top 10 Player of the Match award winners.
-6. Head-to-head comparison between two teams.
-7. Three Matplotlib charts.
-8. Save report as TXT or CSV.
+Place `matches.csv` in the project folder before running the program.
 
-Matches with no winner are excluded from win percentages and toss outcome calculations.
+## Project Features
+1. **Dataset Overview:** Displays the number of rows, columns, data types and missing values.
+2. **Team Performance:** Shows matches played, matches won and winning percentage for each team.
+3. **Toss Analysis:** Calculates how often the toss-winning team also wins the match.
+4. **Venue Analysis:** Compares results when teams bat first and field first at different venues.
+5. **Top Players:** Displays the top 10 Players of the Match.
+6. **Head-to-Head Analysis:** Compares the match records of two teams entered by the user.
+7. **Charts:** Displays graphical representations of IPL data.
+8. **Save Report:** Saves the analysis results into a file.
 
-## Chart explanations
+## Charts Explanation
 
-### 1. Wins by Each Team — Bar Chart
-This chart compares the total number of matches won by each IPL team. The x-axis shows team names and the y-axis shows matches won. Taller bars indicate teams with more wins in the downloaded dataset.
+### 1. Bar Chart – Wins by Team
+This chart displays the total matches won by each IPL team. It helps compare team performance and identify the teams with the highest number of wins.
 
-### 2. Toss Winner Match Result — Pie Chart
-This chart compares matches in which the toss-winning team also won the match with matches in which it lost. The percentages help assess whether winning the toss is associated with winning the match. It shows association, not proof that the toss caused the result.
+### 2. Pie Chart – Toss Winner Match Results
+This chart shows how many times the toss-winning team also won the match compared with how many times it lost. It helps understand the relationship between winning the toss and winning the match.
 
-### 3. Matches Played Per Season — Line Chart
-This chart displays the number of matches recorded in each IPL season. The x-axis represents seasons and the y-axis represents matches played. It helps show how the number of matches changed over time.
+### 3. Line Chart – Matches Played Each Season
+This chart displays the number of IPL matches played in each season. It helps understand how the number of matches changed over the years.
 
-## Project files
-- `main.py`: menu and user interaction.
-- `ipl_analyzer.py`: IPLAnalyzer class and report generation.
-- `analysis.py`: cleaning and analysis functions.
-- `charts.py`: Matplotlib chart creation.
-- `matches.csv`: dataset file to be downloaded separately.
-- `requirements.txt`: required Python packages.
+## Project Structure
+```text
+IPL-Match-Analyzer/
+│
+├── main.py
+├── analysis.py
+├── charts.py
+├── ipl_analyzer.py
+├── matches.csv
+├── README.md
+└── requirements.txt
+```
 
-## How to run
-1. Install Python.
-2. Download `matches.csv` from Kaggle and place it beside `main.py`.
-3. Open a terminal in this project folder.
-4. Install packages:
+## Installation
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+Install the required libraries using:
 
-5. Run:
+```bash
+pip install -r requirements.txt
+```
 
-   ```bash
-   python main.py
-   ```
+## How to Run the Project
+
+1. Download the IPL `matches.csv` dataset from Kaggle.
+2. Keep the dataset in the project folder.
+3. Open the project folder in VS Code.
+4. Install the required Python libraries.
+5. Run the following command:
+
+```bash
+python main.py
+```
+
+6. Select an option from the menu to perform the analysis.
+
+## Menu Options
+
+- 1 – Dataset Overview
+- 2 – Team Performance
+- 3 – Toss Analysis
+- 4 – Venue Analysis
+- 5 – Top Player of the Match Winners
+- 6 – Head-to-Head Record
+- 7 – Show Charts
+- 8 – Save Report
+- 0 – Exit
 
 ## Conclusion
-The program uses historical IPL match results to calculate whether the toss winner also won the match. The final conclusion should be written after running the analysis on the selected dataset and referring to the calculated percentage and charts. Results may differ depending on the dataset version and seasons included.
+IPL Match Analyzer makes IPL match data easier to understand through statistical analysis and graphical visualization. It helps users compare teams, study toss results, analyze venues and understand player performance.
+
+## Author
+**Khushi Mashru**
